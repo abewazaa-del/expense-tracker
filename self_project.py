@@ -41,7 +41,7 @@ def show_expenses():
             expense["category"]
         )
 
-
+# Calculate total expenses
 def show_total():
     if not expenses:
         print("There are no expenses!")
